@@ -1,1 +1,8 @@
-Hello this is Kindness! Here is some math: $$\lim_{ n \to \infty } \left( 1+\frac{1}{n} \right)^{n}=e $$
+---
+title: Models and Monsters
+description: Notes on algebraic model theory and structures.
+draft: false
+permalink: /
+---
+
+Hello and welcome to Kindness Chen's corner of mathematics.
