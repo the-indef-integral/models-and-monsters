@@ -1,0 +1,12 @@
+{
+  "accentColor": "",
+  "theme": "moonstone",
+  "baseFontSize": 16,
+  "enabledCssSnippets": [
+    "my_callouts",
+    "callouts"
+  ],
+  "cssTheme": "Typewriter",
+  "translucency": false,
+  "showRibbon": true
+}
