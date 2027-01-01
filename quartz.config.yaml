@@ -1,0 +1,19 @@
+extends: default
+configuration:
+  pageTitle: Models and Monsters
+  baseUrl: the-indef-integral.github.io/models-and-monsters
+plugins:
+  - source: "@quartz-community/graph"
+    enabled: false # turn off a default plugin
+  - source: "@quartz-community/obsidian-flavored-markdown"
+    enabled: true
+    options:
+      enableInHtmlEmbed: false
+      enableCheckbox: true
+    order: 40
+  - source: "@quartz-community/latex"
+    enabled: true
+    options:
+      renderEngine: katex
+    order: 80
+
