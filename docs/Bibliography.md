@@ -1,0 +1,3 @@
+- David Marker, *Model Theory: An Introduction* ^marker
+- Anand Pillay, *Geometric Stability Theory* ^pillay-gst
+- 
