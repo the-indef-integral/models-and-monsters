@@ -5,6 +5,15 @@ configuration:
 plugins:
   - source: "@quartz-community/graph"
     enabled: false # turn off a default plugin
+  - source: "@quartz-community/github-flavored-markdown"
+    enabled: true
+    options:
+       enableSmartyPants: true
+       linkHeadings: true
+       singleTilde: true
+       replacements: {}
+    order: 30
+
   - source: "@quartz-community/obsidian-flavored-markdown"
     enabled: true
     options:
